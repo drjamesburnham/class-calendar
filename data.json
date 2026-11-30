@@ -767,14 +767,14 @@
       "id": "9e929901654a05",
       "date": "2026-12-02",
       "period": 4,
-      "title": "Vocabulary / Journal Entry",
+      "title": "Vocabulary 3",
       "description": ""
     },
     {
       "id": "da517c96f8446f",
       "date": "2026-12-03",
       "period": 1,
-      "title": "The Interlopers",
+      "title": "The Most Dangerous Game / Figurative Language",
       "description": ""
     },
     {
@@ -802,7 +802,7 @@
       "id": "74b1df781650ed",
       "date": "2026-12-04",
       "period": 4,
-      "title": "The Interlopers",
+      "title": "The Most Dangerous Game / Figurative Language",
       "description": ""
     }
   ],
@@ -1799,23 +1799,23 @@
       "calendarDue": true
     },
     {
-      "id": "ahs-due-f7ade58f943f93",
+      "id": "ahs-due-536a947de45178",
       "date": "2026-12-02",
       "periods": [
         4
       ],
-      "title": "Vocab Quiz",
+      "title": "Vocab Quiz 3",
       "kind": "daily",
       "scope": "daily",
       "calendarDue": true
     },
     {
-      "id": "ahs-due-130dd39371a20c",
+      "id": "ahs-due-7a996d44c7573a",
       "date": "2026-12-03",
       "periods": [
         1
       ],
-      "title": "The Interlopers Questions",
+      "title": "The Most Dangerous Game/Figurative Language Questions",
       "kind": "daily",
       "scope": "daily",
       "calendarDue": true
@@ -1854,23 +1854,23 @@
       "calendarDue": true
     },
     {
-      "id": "ahs-due-8265011d3113c7",
+      "id": "ahs-due-dc798e78938956",
       "date": "2026-12-04",
       "periods": [
         4
       ],
-      "title": "The Interlopers Questions",
+      "title": "The Most Dangerous Game/Figurative Language Questions",
       "kind": "daily",
       "scope": "daily",
       "calendarDue": true
     },
     {
-      "id": "ahs-due-f008964bd93052",
+      "id": "ahs-due-b8321079b8d2dc",
       "date": "2026-12-09",
       "periods": [
         1
       ],
-      "title": "Vocab Quiz",
+      "title": "Vocab Quiz 4",
       "kind": "daily",
       "scope": "daily",
       "calendarDue": true
@@ -1933,7 +1933,7 @@
       "id": "2b1b5251a35eb4",
       "date": "2026-12-09",
       "period": 1,
-      "title": "Vocabulary / Journal Entry"
+      "title": "Vocabulary 4"
     },
     {
       "id": "624079161f1628",
@@ -1957,13 +1957,13 @@
       "id": "4efbcea9faa1ea",
       "date": "2026-12-10",
       "period": 4,
-      "title": "The Scarlet Ibis"
+      "title": "The Cask of Amontillado"
     },
     {
       "id": "ffb69c69d8eca7",
       "date": "2026-12-11",
       "period": 1,
-      "title": "The Scarlet Ibis"
+      "title": "The Cask of Amontillado"
     },
     {
       "id": "f56db385b11e1c",
