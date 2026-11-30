@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "builtOn": "2026-11-29",
-  "releasedThrough": "2026-11-29",
-  "calendarCheckedOn": "2026-11-29",
+  "builtOn": "2026-11-30",
+  "releasedThrough": "2026-12-06",
+  "calendarCheckedOn": "2026-11-30",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
-  "planningThrough": "2026-12-06",
+  "planningThrough": "2026-12-13",
   "lessons": [
     {
       "id": "8af429ae37594c",
@@ -720,6 +720,90 @@
       "period": 7,
       "title": "Poetry Recitation",
       "description": ""
+    },
+    {
+      "id": "43f991df010049",
+      "date": "2026-11-30",
+      "period": 2,
+      "title": "Essay Prep",
+      "description": ""
+    },
+    {
+      "id": "569f12ff40f1b5",
+      "date": "2026-11-30",
+      "period": 4,
+      "title": "The Most Dangerous Game",
+      "description": ""
+    },
+    {
+      "id": "e7218088799bd2",
+      "date": "2026-12-01",
+      "period": 1,
+      "title": "The Most Dangerous Game",
+      "description": ""
+    },
+    {
+      "id": "a87bb0441c5caf",
+      "date": "2026-12-01",
+      "period": 5,
+      "title": "Essay Prep",
+      "description": ""
+    },
+    {
+      "id": "cdcfb7bc77f067",
+      "date": "2026-12-01",
+      "period": 7,
+      "title": "Essay Prep",
+      "description": ""
+    },
+    {
+      "id": "82dabfd45090a5",
+      "date": "2026-12-02",
+      "period": 2,
+      "title": "Genius Project–Feedback and Conference 2",
+      "description": "Students will finalize project conclusions and presentation content, respond to feedback, and leave the second conference with a final revision plan."
+    },
+    {
+      "id": "9e929901654a05",
+      "date": "2026-12-02",
+      "period": 4,
+      "title": "Vocabulary / Journal Entry",
+      "description": ""
+    },
+    {
+      "id": "da517c96f8446f",
+      "date": "2026-12-03",
+      "period": 1,
+      "title": "The Interlopers",
+      "description": ""
+    },
+    {
+      "id": "64ae0271f50706",
+      "date": "2026-12-03",
+      "period": 5,
+      "title": "In-Class Essay",
+      "description": ""
+    },
+    {
+      "id": "bc8e533647973b",
+      "date": "2026-12-03",
+      "period": 7,
+      "title": "In-Class Essay",
+      "description": ""
+    },
+    {
+      "id": "b7beefaea496e9",
+      "date": "2026-12-04",
+      "period": 2,
+      "title": "In-Class Essay",
+      "description": ""
+    },
+    {
+      "id": "74b1df781650ed",
+      "date": "2026-12-04",
+      "period": 4,
+      "title": "The Interlopers",
+      "description": ""
     }
   ],
   "classDays": [
@@ -1414,6 +1498,54 @@
     {
       "period": 7,
       "date": "2026-11-24"
+    },
+    {
+      "period": 2,
+      "date": "2026-11-30"
+    },
+    {
+      "period": 4,
+      "date": "2026-11-30"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-01"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-01"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-01"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-02"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-02"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-03"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-03"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-03"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-04"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-04"
     }
   ],
   "deadlines": [
@@ -1450,6 +1582,7 @@
       "kind": "proposed",
       "project": "Genius Project · Step 7",
       "title": "Development and Peer Feedback",
+      "description": "Share your work with your teacher to finalize your project conclusions and presentation content. Choose useful feedback, plan revisions, and document how your presentation has changed. Present your process portfolio.",
       "scope": "long-term",
       "date": "2026-12-02",
       "calendarDue": true
@@ -1462,6 +1595,7 @@
       "kind": "proposed",
       "project": "Genius Project · Step 8",
       "title": "Second Conference and Final Revision Plan",
+      "description": "You will present all of the information you will use for your presentation. Leave the conference with a clear plan for completing your genius project. Present your process portfolio.",
       "scope": "long-term",
       "date": "2026-12-02",
       "calendarDue": true
@@ -1731,6 +1865,17 @@
       "calendarDue": true
     },
     {
+      "id": "ahs-due-f008964bd93052",
+      "date": "2026-12-09",
+      "periods": [
+        1
+      ],
+      "title": "Vocab Quiz",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
       "id": "ahs-due-48d89ee4d92c7d",
       "date": "2026-12-10",
       "periods": [
@@ -1755,76 +1900,82 @@
   ],
   "plans": [
     {
-      "id": "43f991df010049",
-      "date": "2026-11-30",
-      "period": 2,
-      "title": "Essay Prep"
-    },
-    {
-      "id": "569f12ff40f1b5",
-      "date": "2026-11-30",
-      "period": 4,
-      "title": "The Most Dangerous Game"
-    },
-    {
-      "id": "e7218088799bd2",
-      "date": "2026-12-01",
+      "id": "2dbcd62c193c50",
+      "date": "2026-12-07",
       "period": 1,
-      "title": "The Most Dangerous Game"
+      "title": "The Cask of Amontillado"
     },
     {
-      "id": "a87bb0441c5caf",
-      "date": "2026-12-01",
+      "id": "53bf7de973a141",
+      "date": "2026-12-07",
       "period": 5,
-      "title": "Essay Prep"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "cdcfb7bc77f067",
-      "date": "2026-12-01",
+      "id": "5d15839c9d79df",
+      "date": "2026-12-07",
       "period": 7,
-      "title": "Essay Prep"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "82dabfd45090a5",
-      "date": "2026-12-02",
+      "id": "f31aaf1a890ed8",
+      "date": "2026-12-08",
       "period": 2,
-      "title": "Genius Project–Feedback and Conference 2"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "9e929901654a05",
-      "date": "2026-12-02",
+      "id": "85fb07087cd3b2",
+      "date": "2026-12-08",
       "period": 4,
+      "title": "The Cask of Amontillado"
+    },
+    {
+      "id": "2b1b5251a35eb4",
+      "date": "2026-12-09",
+      "period": 1,
       "title": "Vocabulary / Journal Entry"
     },
     {
-      "id": "da517c96f8446f",
-      "date": "2026-12-03",
-      "period": 1,
-      "title": "The Interlopers"
-    },
-    {
-      "id": "64ae0271f50706",
-      "date": "2026-12-03",
+      "id": "624079161f1628",
+      "date": "2026-12-09",
       "period": 5,
-      "title": "In-Class Essay"
+      "title": "Genius Project Conference 2, Final Submission, and Exhibitions"
     },
     {
-      "id": "bc8e533647973b",
-      "date": "2026-12-03",
+      "id": "0cfe522b60cdcd",
+      "date": "2026-12-09",
       "period": 7,
-      "title": "In-Class Essay"
+      "title": "Genius Project Conference 2, Final Submission, and Exhibitions"
     },
     {
-      "id": "b7beefaea496e9",
-      "date": "2026-12-04",
+      "id": "3c1baf179836a6",
+      "date": "2026-12-10",
       "period": 2,
-      "title": "In-Class Essay"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "74b1df781650ed",
-      "date": "2026-12-04",
+      "id": "4efbcea9faa1ea",
+      "date": "2026-12-10",
       "period": 4,
-      "title": "The Interlopers"
+      "title": "The Scarlet Ibis"
+    },
+    {
+      "id": "ffb69c69d8eca7",
+      "date": "2026-12-11",
+      "period": 1,
+      "title": "The Scarlet Ibis"
+    },
+    {
+      "id": "f56db385b11e1c",
+      "date": "2026-12-11",
+      "period": 5,
+      "title": "Genius Project Exhibitions"
+    },
+    {
+      "id": "99374314f8f1e7",
+      "date": "2026-12-11",
+      "period": 7,
+      "title": "Genius Project Exhibitions"
     }
   ],
   "assessments": [
@@ -1869,6 +2020,27 @@
       "date": "2026-11-20",
       "title": "Odyssey Part 2 Test",
       "type": "test"
+    },
+    {
+      "id": "64ae0271f50706-0",
+      "period": 5,
+      "date": "2026-12-03",
+      "title": "In-Class Essay",
+      "type": "paper"
+    },
+    {
+      "id": "bc8e533647973b-0",
+      "period": 7,
+      "date": "2026-12-03",
+      "title": "In-Class Essay",
+      "type": "paper"
+    },
+    {
+      "id": "b7beefaea496e9-0",
+      "period": 2,
+      "date": "2026-12-04",
+      "title": "In-Class Essay",
+      "type": "paper"
     }
   ],
   "lastDue": [
