@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-01",
+  "builtOn": "2026-12-02",
   "releasedThrough": "2026-12-06",
-  "calendarCheckedOn": "2026-12-01",
+  "calendarCheckedOn": "2026-12-02",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-13",
@@ -2045,14 +2045,14 @@
   ],
   "lastDue": [
     {
-      "id": "2a0473a9ea255b-0",
-      "date": "2026-11-20",
-      "title": "Odyssey Part 2 Test",
-      "type": "test",
+      "id": "ahs-due-b8058292214d2b",
+      "date": "2026-12-01",
       "periods": [
         1
       ],
-      "kind": "daily"
+      "title": "Most Dangerous Game Questions",
+      "kind": "daily",
+      "scope": "daily"
     },
     {
       "id": "ahs-due-349eda62a5bafb",
