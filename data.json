@@ -1865,6 +1865,50 @@
       "calendarDue": true
     },
     {
+      "id": "ahs-due-e0b05d2c05ecdf",
+      "date": "2026-12-07",
+      "periods": [
+        1
+      ],
+      "title": "Interloper Questions",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
+      "id": "ahs-due-fe6065e9913214",
+      "date": "2026-12-07",
+      "periods": [
+        5
+      ],
+      "title": "Questions1-8 (Textbook p. 482).",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
+      "id": "ahs-due-c6a3ed6a0c32ef",
+      "date": "2026-12-08",
+      "periods": [
+        2
+      ],
+      "title": "Questions1-8 (Textbook p. 482).",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
+      "id": "ahs-due-a9d1350f47eedb",
+      "date": "2026-12-08",
+      "periods": [
+        4
+      ],
+      "title": "Interloper Questions",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
       "id": "ahs-due-b8321079b8d2dc",
       "date": "2026-12-09",
       "periods": [
@@ -1903,13 +1947,13 @@
       "id": "2dbcd62c193c50",
       "date": "2026-12-07",
       "period": 1,
-      "title": "The Cask of Amontillado"
+      "title": "The Interlopers"
     },
     {
       "id": "53bf7de973a141",
       "date": "2026-12-07",
       "period": 5,
-      "title": "Genius Project Exhibitions"
+      "title": "Living Like Weasels” (Textbook p. 477)"
     },
     {
       "id": "5d15839c9d79df",
@@ -1921,13 +1965,13 @@
       "id": "f31aaf1a890ed8",
       "date": "2026-12-08",
       "period": 2,
-      "title": "Genius Project Exhibitions"
+      "title": "Living Like Weasels” (Textbook p. 477)"
     },
     {
       "id": "85fb07087cd3b2",
       "date": "2026-12-08",
       "period": 4,
-      "title": "The Cask of Amontillado"
+      "title": "The Interlopers"
     },
     {
       "id": "2b1b5251a35eb4",
