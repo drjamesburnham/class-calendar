@@ -14,10 +14,13 @@ let storage = null;
 try { storage = window.localStorage; } catch {}
 const preferences = readPreferences(storage);
 let data;
+let calendarBody;
+let refreshInProgress = false;
 let state;
 let today;
 let currentWeek;
 const minimumWeek = weekStart("2026-08-12");
+const refreshInterval = 60_000;
 
 function remember() {
   const saved = savePreferences(storage, {
@@ -270,23 +273,72 @@ function changeRange(direction, byMonth = false) {
   remember();
 }
 function refreshSchoolDate() {
-  if (!data || data.preview) return;
   const currentDate = pacificToday();
-  if (currentDate === today) return;
+  if (currentDate === today) return false;
   today = currentDate;
   currentWeek = weekStart(today > TERM_END ? TERM_END : today);
   if (state.followCurrent) {
     state.week = currentWeek;
     state.month = (today > TERM_END ? TERM_END : today).slice(0, 7);
   }
+  return true;
+}
+function updateCalendarView() {
   clampWeek();
+  $("update-label").textContent = "Calendar checked " + dateLabel(data.calendarCheckedOn, { year: "numeric" });
   render();
   if (state.period) remember();
 }
+async function fetchCalendarBody() {
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 15_000);
+  // Share a URL within each minute and recheck the GitHub Pages cache on the next one.
+  const minute = Math.floor(Date.now() / refreshInterval);
+  try {
+    const response = await fetch("./data.json?minute=" + minute, {
+      cache: "no-store",
+      signal: controller.signal,
+    });
+    if (!response.ok) throw new Error("Calendar data unavailable");
+    return await response.text();
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+function parseCalendar(body) {
+  const payload = JSON.parse(body);
+  const dateFields = ["calendarCheckedOn", "releasedThrough", "planningThrough"];
+  const listFields = ["lessons", "classDays", "deadlines", "plans",
+    "assessments", "lastDue", "announcements", "automaticNotices"];
+  if (payload?.schema !== 1 || !dateFields.every(key => /^\d{4}-\d{2}-\d{2}$/.test(payload[key])) ||
+      !listFields.every(key => Array.isArray(payload[key]))) {
+    throw new Error("Calendar data is incomplete");
+  }
+  return payload;
+}
+async function refreshCalendar() {
+  if (document.visibilityState !== "visible" || refreshInProgress) return;
+  refreshInProgress = true;
+  let changed = false;
+  try {
+    const body = await fetchCalendarBody();
+    if (body !== calendarBody) {
+      const next = parseCalendar(body);
+      if (next.preview) throw new Error("Preview data cannot refresh the student calendar");
+      data = next;
+      calendarBody = body;
+      changed = true;
+    }
+  } catch (error) {
+    console.warn("Calendar refresh could not load new data.", error);
+  } finally {
+    refreshInProgress = false;
+  }
+  if (refreshSchoolDate() || changed) updateCalendarView();
+}
 async function start() {
-  const response = await fetch("./data.json", { cache: "no-store" });
-  if (!response.ok) throw new Error("Calendar data unavailable");
-  data = await response.json();
+  calendarBody = await fetchCalendarBody();
+  data = parseCalendar(calendarBody);
   today = data.preview?.asOf || pacificToday();
   currentWeek = weekStart(today > TERM_END ? TERM_END : today);
   const queryPeriod = Number(new URL(location.href).searchParams.get("period"));
@@ -297,8 +349,6 @@ async function start() {
       : preferences.month || (preferences.week || currentWeek).slice(0, 7),
     followCurrent: preferences.followCurrent,
   };
-  clampWeek();
-  $("update-label").textContent = "Calendar checked " + dateLabel(data.calendarCheckedOn, { year: "numeric" });
   $("previous-date").addEventListener("click", () => changeRange(-1));
   $("next-date").addEventListener("click", () => changeRange(1));
   $("previous-month").addEventListener("click", () => changeRange(-1, true));
@@ -314,13 +364,11 @@ async function start() {
   $("item-dialog").addEventListener("click", event => {
     if (event.target === $("item-dialog")) $("item-dialog").close();
   });
-  render();
-  if (state.period) remember();
-  window.addEventListener("focus", refreshSchoolDate);
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible") refreshSchoolDate();
-  });
-  window.setInterval(refreshSchoolDate, 60_000);
+  updateCalendarView();
+  if (data.preview) return;
+  window.addEventListener("focus", refreshCalendar);
+  document.addEventListener("visibilitychange", refreshCalendar);
+  window.setInterval(refreshCalendar, refreshInterval);
 }
 start().catch(error => {
   console.error(error);
