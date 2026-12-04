@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-03",
+  "builtOn": "2026-12-04",
   "releasedThrough": "2026-12-06",
-  "calendarCheckedOn": "2026-12-03",
+  "calendarCheckedOn": "2026-12-04",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-13",
@@ -2089,12 +2089,12 @@
   ],
   "lastDue": [
     {
-      "id": "ahs-due-b8058292214d2b",
-      "date": "2026-12-01",
+      "id": "ahs-due-7a996d44c7573a",
+      "date": "2026-12-03",
       "periods": [
         1
       ],
-      "title": "Most Dangerous Game Questions",
+      "title": "The Most Dangerous Game/Figurative Language Questions",
       "kind": "daily",
       "scope": "daily"
     },
@@ -2129,42 +2129,22 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-003a83f3c6ecb2",
-      "date": "2026-11-24",
+      "id": "ahs-due-28f640f62a9436",
+      "date": "2026-12-03",
       "periods": [
         5
       ],
-      "title": "Poetry Recitation",
+      "title": "In-Class Essay - \"What Makes a Hero?\"",
       "kind": "daily",
       "scope": "daily"
     },
     {
-      "id": "ahs-due-ce85421b26f81d",
-      "date": "2026-11-24",
-      "periods": [
-        5
-      ],
-      "title": "First Knight Video WS",
-      "kind": "daily",
-      "scope": "daily"
-    },
-    {
-      "id": "ahs-due-43cd74eeaf94ef",
-      "date": "2026-11-24",
+      "id": "ahs-due-ecae1ca372ec66",
+      "date": "2026-12-03",
       "periods": [
         7
       ],
-      "title": "Poetry Recitation",
-      "kind": "daily",
-      "scope": "daily"
-    },
-    {
-      "id": "ahs-due-f719553be25be7",
-      "date": "2026-11-24",
-      "periods": [
-        7
-      ],
-      "title": "First Knight Video WS",
+      "title": "In-Class Essay - \"What Makes a Hero?\"",
       "kind": "daily",
       "scope": "daily"
     }
