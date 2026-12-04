@@ -1887,6 +1887,17 @@
       "calendarDue": true
     },
     {
+      "id": "ahs-due-a039ecb4c79c32",
+      "date": "2026-12-07",
+      "periods": [
+        7
+      ],
+      "title": "Questions1-8 (Textbook p. 482).",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
       "id": "ahs-due-c6a3ed6a0c32ef",
       "date": "2026-12-08",
       "periods": [
@@ -1959,7 +1970,7 @@
       "id": "5d15839c9d79df",
       "date": "2026-12-07",
       "period": 7,
-      "title": "Genius Project Exhibitions"
+      "title": "Living Like Weasels” (Textbook p. 477)"
     },
     {
       "id": "f31aaf1a890ed8",
