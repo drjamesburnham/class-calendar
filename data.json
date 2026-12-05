@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-04",
+  "builtOn": "2026-12-05",
   "releasedThrough": "2026-12-06",
-  "calendarCheckedOn": "2026-12-04",
+  "calendarCheckedOn": "2026-12-05",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-13",
@@ -2110,32 +2110,22 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-349eda62a5bafb",
-      "date": "2026-11-23",
+      "id": "ahs-due-11fe1375c70139",
+      "date": "2026-12-04",
       "periods": [
         2
       ],
-      "title": "Poetry Recitation",
+      "title": "In-Class Essay - \"What Makes a Hero?\"",
       "kind": "daily",
       "scope": "daily"
     },
     {
-      "id": "ahs-due-f662b72d31d768",
-      "date": "2026-11-23",
-      "periods": [
-        2
-      ],
-      "title": "First Knight Video WS",
-      "kind": "daily",
-      "scope": "daily"
-    },
-    {
-      "id": "ahs-due-536a947de45178",
-      "date": "2026-12-02",
+      "id": "ahs-due-dc798e78938956",
+      "date": "2026-12-04",
       "periods": [
         4
       ],
-      "title": "Vocab Quiz 3",
+      "title": "The Most Dangerous Game/Figurative Language Questions",
       "kind": "daily",
       "scope": "daily"
     },
