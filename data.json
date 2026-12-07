@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-06",
-  "releasedThrough": "2026-12-06",
-  "calendarCheckedOn": "2026-12-06",
+  "builtOn": "2026-12-07",
+  "releasedThrough": "2026-12-13",
+  "calendarCheckedOn": "2026-12-07",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
-  "planningThrough": "2026-12-13",
+  "planningThrough": "2026-12-18",
   "lessons": [
     {
       "id": "8af429ae37594c",
@@ -804,6 +804,97 @@
       "period": 4,
       "title": "The Most Dangerous Game / Figurative Language",
       "description": ""
+    },
+    {
+      "id": "2dbcd62c193c50",
+      "date": "2026-12-07",
+      "period": 1,
+      "title": "The Interlopers",
+      "description": ""
+    },
+    {
+      "id": "53bf7de973a141",
+      "date": "2026-12-07",
+      "period": 5,
+      "title": "Living Like Weasels” (Textbook p. 477)",
+      "description": ""
+    },
+    {
+      "id": "5d15839c9d79df",
+      "date": "2026-12-07",
+      "period": 7,
+      "title": "Living Like Weasels” (Textbook p. 477)",
+      "description": ""
+    },
+    {
+      "id": "f31aaf1a890ed8",
+      "date": "2026-12-08",
+      "period": 2,
+      "title": "Living Like Weasels” (Textbook p. 477)",
+      "description": ""
+    },
+    {
+      "id": "85fb07087cd3b2",
+      "date": "2026-12-08",
+      "period": 4,
+      "title": "The Interlopers",
+      "description": ""
+    },
+    {
+      "id": "2b1b5251a35eb4",
+      "date": "2026-12-09",
+      "period": 1,
+      "title": "Vocabulary 4",
+      "description": ""
+    },
+    {
+      "id": "624079161f1628",
+      "date": "2026-12-09",
+      "period": 5,
+      "title": "Genius Project Conference 2, Final Submission, and Exhibitions",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period. Conference 2 and final submission are still scheduled for this class period."
+    },
+    {
+      "id": "0cfe522b60cdcd",
+      "date": "2026-12-09",
+      "period": 7,
+      "title": "Genius Project Conference 2, Final Submission, and Exhibitions",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period. Conference 2 and final submission are still scheduled for this class period."
+    },
+    {
+      "id": "3c1baf179836a6",
+      "date": "2026-12-10",
+      "period": 2,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "4efbcea9faa1ea",
+      "date": "2026-12-10",
+      "period": 4,
+      "title": "The Cask of Amontillado",
+      "description": ""
+    },
+    {
+      "id": "ffb69c69d8eca7",
+      "date": "2026-12-11",
+      "period": 1,
+      "title": "The Cask of Amontillado",
+      "description": ""
+    },
+    {
+      "id": "f56db385b11e1c",
+      "date": "2026-12-11",
+      "period": 5,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "99374314f8f1e7",
+      "date": "2026-12-11",
+      "period": 7,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
     }
   ],
   "classDays": [
@@ -1546,6 +1637,58 @@
     {
       "period": 4,
       "date": "2026-12-04"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-07"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-07"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-07"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-08"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-08"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-09"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-09"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-09"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-10"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-10"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-11"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-11"
     }
   ],
   "deadlines": [
@@ -1951,86 +2094,113 @@
       "kind": "hard",
       "scope": "long-term",
       "calendarDue": true
+    },
+    {
+      "id": "ahs-due-002a5b08cd8e27",
+      "date": "2026-12-14",
+      "periods": [
+        4
+      ],
+      "title": "The Necklace Questions",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
+      "id": "ahs-due-af1b7e6bdc0ea0",
+      "date": "2026-12-15",
+      "periods": [
+        1
+      ],
+      "title": "The Necklace Questions",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
+    },
+    {
+      "id": "ahs-due-d89291de7ce43d",
+      "date": "2026-12-16",
+      "periods": [
+        4
+      ],
+      "title": "Vocab Quiz 4",
+      "kind": "daily",
+      "scope": "daily",
+      "calendarDue": true
     }
   ],
   "plans": [
     {
-      "id": "2dbcd62c193c50",
-      "date": "2026-12-07",
-      "period": 1,
-      "title": "The Interlopers"
-    },
-    {
-      "id": "53bf7de973a141",
-      "date": "2026-12-07",
-      "period": 5,
-      "title": "Living Like Weasels” (Textbook p. 477)"
-    },
-    {
-      "id": "5d15839c9d79df",
-      "date": "2026-12-07",
-      "period": 7,
-      "title": "Living Like Weasels” (Textbook p. 477)"
-    },
-    {
-      "id": "f31aaf1a890ed8",
-      "date": "2026-12-08",
+      "id": "839d9d3caeb284",
+      "date": "2026-12-14",
       "period": 2,
-      "title": "Living Like Weasels” (Textbook p. 477)"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "85fb07087cd3b2",
-      "date": "2026-12-08",
+      "id": "b95d2413aa01b9",
+      "date": "2026-12-14",
       "period": 4,
-      "title": "The Interlopers"
+      "title": "The Necklace"
     },
     {
-      "id": "2b1b5251a35eb4",
-      "date": "2026-12-09",
+      "id": "e45dfe7166ea97",
+      "date": "2026-12-15",
       "period": 1,
+      "title": "The Necklace"
+    },
+    {
+      "id": "2f1041efd32064",
+      "date": "2026-12-15",
+      "period": 5,
+      "title": "Genius Project Exhibitions"
+    },
+    {
+      "id": "25838bff5e5ffc",
+      "date": "2026-12-15",
+      "period": 7,
+      "title": "Genius Project Exhibitions"
+    },
+    {
+      "id": "9ac38dc204b7b0",
+      "date": "2026-12-16",
+      "period": 2,
+      "title": "Genius Project Exhibitions"
+    },
+    {
+      "id": "46807f50fb8a09",
+      "date": "2026-12-16",
+      "period": 4,
       "title": "Vocabulary 4"
     },
     {
-      "id": "624079161f1628",
-      "date": "2026-12-09",
+      "id": "8ab9f21b2e5d6c",
+      "date": "2026-12-17",
+      "period": 1,
+      "title": "Holiday Celebration"
+    },
+    {
+      "id": "6c8950c7787e87",
+      "date": "2026-12-17",
       "period": 5,
-      "title": "Genius Project Conference 2, Final Submission, and Exhibitions"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "0cfe522b60cdcd",
-      "date": "2026-12-09",
+      "id": "68ae63392f5402",
+      "date": "2026-12-17",
       "period": 7,
-      "title": "Genius Project Conference 2, Final Submission, and Exhibitions"
+      "title": "Genius Project Exhibitions"
     },
     {
-      "id": "3c1baf179836a6",
-      "date": "2026-12-10",
+      "id": "9deddd650fbe82",
+      "date": "2026-12-18",
       "period": 2,
       "title": "Genius Project Exhibitions"
     },
     {
-      "id": "4efbcea9faa1ea",
-      "date": "2026-12-10",
+      "id": "87ef543ae480e0",
+      "date": "2026-12-18",
       "period": 4,
-      "title": "The Cask of Amontillado"
-    },
-    {
-      "id": "ffb69c69d8eca7",
-      "date": "2026-12-11",
-      "period": 1,
-      "title": "The Cask of Amontillado"
-    },
-    {
-      "id": "f56db385b11e1c",
-      "date": "2026-12-11",
-      "period": 5,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "99374314f8f1e7",
-      "date": "2026-12-11",
-      "period": 7,
-      "title": "Genius Project Exhibitions"
+      "title": "Holiday Celebration"
     }
   ],
   "assessments": [
