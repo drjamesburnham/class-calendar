@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-07",
+  "builtOn": "2026-12-08",
   "releasedThrough": "2026-12-13",
-  "calendarCheckedOn": "2026-12-07",
+  "calendarCheckedOn": "2026-12-08",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2270,12 +2270,12 @@
   ],
   "lastDue": [
     {
-      "id": "ahs-due-7a996d44c7573a",
-      "date": "2026-12-03",
+      "id": "ahs-due-e0b05d2c05ecdf",
+      "date": "2026-12-07",
       "periods": [
         1
       ],
-      "title": "The Most Dangerous Game/Figurative Language Questions",
+      "title": "Interloper Questions",
       "kind": "daily",
       "scope": "daily"
     },
@@ -2300,22 +2300,22 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-28f640f62a9436",
-      "date": "2026-12-03",
+      "id": "ahs-due-fe6065e9913214",
+      "date": "2026-12-07",
       "periods": [
         5
       ],
-      "title": "In-Class Essay - \"What Makes a Hero?\"",
+      "title": "Questions1-8 (Textbook p. 482).",
       "kind": "daily",
       "scope": "daily"
     },
     {
-      "id": "ahs-due-ecae1ca372ec66",
-      "date": "2026-12-03",
+      "id": "ahs-due-a039ecb4c79c32",
+      "date": "2026-12-07",
       "periods": [
         7
       ],
-      "title": "In-Class Essay - \"What Makes a Hero?\"",
+      "title": "Questions1-8 (Textbook p. 482).",
       "kind": "daily",
       "scope": "daily"
     }
