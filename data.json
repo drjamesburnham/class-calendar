@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-08",
+  "builtOn": "2026-12-09",
   "releasedThrough": "2026-12-13",
-  "calendarCheckedOn": "2026-12-08",
+  "calendarCheckedOn": "2026-12-09",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2280,22 +2280,22 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-11fe1375c70139",
-      "date": "2026-12-04",
+      "id": "ahs-due-c6a3ed6a0c32ef",
+      "date": "2026-12-08",
       "periods": [
         2
       ],
-      "title": "In-Class Essay - \"What Makes a Hero?\"",
+      "title": "Questions1-8 (Textbook p. 482).",
       "kind": "daily",
       "scope": "daily"
     },
     {
-      "id": "ahs-due-dc798e78938956",
-      "date": "2026-12-04",
+      "id": "ahs-due-a9d1350f47eedb",
+      "date": "2026-12-08",
       "periods": [
         4
       ],
-      "title": "The Most Dangerous Game/Figurative Language Questions",
+      "title": "Interloper Questions",
       "kind": "daily",
       "scope": "daily"
     },
