@@ -872,14 +872,14 @@
       "id": "4efbcea9faa1ea",
       "date": "2026-12-10",
       "period": 4,
-      "title": "The Necklace",
+      "title": "STAR / The Necklace",
       "description": ""
     },
     {
       "id": "ffb69c69d8eca7",
       "date": "2026-12-11",
       "period": 1,
-      "title": "The Necklace",
+      "title": "STAR / The Necklace",
       "description": ""
     },
     {
@@ -2176,7 +2176,7 @@
       "id": "8ab9f21b2e5d6c",
       "date": "2026-12-17",
       "period": 1,
-      "title": "STAR Testing"
+      "title": "Short Story Test"
     },
     {
       "id": "6c8950c7787e87",
@@ -2200,7 +2200,7 @@
       "id": "87ef543ae480e0",
       "date": "2026-12-18",
       "period": 4,
-      "title": "STAR Testing"
+      "title": "Short Story Test"
     }
   ],
   "assessments": [
@@ -2406,6 +2406,28 @@
       "label": "Planned test",
       "startsOn": "2026-12-02",
       "endsOn": "2026-12-16"
+    },
+    {
+      "id": "test-notice-8ab9f21b2e5d6c-0",
+      "title": "Short Story Test",
+      "periods": [
+        1
+      ],
+      "date": "2026-12-17",
+      "label": "Planned test",
+      "startsOn": "2026-12-03",
+      "endsOn": "2026-12-17"
+    },
+    {
+      "id": "test-notice-87ef543ae480e0-0",
+      "title": "Short Story Test",
+      "periods": [
+        4
+      ],
+      "date": "2026-12-18",
+      "label": "Planned test",
+      "startsOn": "2026-12-04",
+      "endsOn": "2026-12-18"
     }
   ]
 }
