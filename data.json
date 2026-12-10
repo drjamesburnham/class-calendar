@@ -886,14 +886,14 @@
       "id": "f56db385b11e1c",
       "date": "2026-12-11",
       "period": 5,
-      "title": "Genius Project Exhibitions",
+      "title": "Presentations / STAR Test",
       "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
     },
     {
       "id": "99374314f8f1e7",
       "date": "2026-12-11",
       "period": 7,
-      "title": "Genius Project Exhibitions",
+      "title": "Presentations / STAR Test",
       "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
     }
   ],
@@ -2164,7 +2164,7 @@
       "id": "9ac38dc204b7b0",
       "date": "2026-12-16",
       "period": 2,
-      "title": "Genius Project Exhibitions"
+      "title": "Presentations / STAR Test"
     },
     {
       "id": "46807f50fb8a09",
@@ -2266,6 +2266,20 @@
       "date": "2026-12-04",
       "title": "In-Class Essay",
       "type": "paper"
+    },
+    {
+      "id": "f56db385b11e1c-0",
+      "period": 5,
+      "date": "2026-12-11",
+      "title": "STAR Test",
+      "type": "test"
+    },
+    {
+      "id": "99374314f8f1e7-0",
+      "period": 7,
+      "date": "2026-12-11",
+      "title": "STAR Test",
+      "type": "test"
     }
   ],
   "lastDue": [
@@ -2359,5 +2373,39 @@
       "status": "active"
     }
   ],
-  "automaticNotices": []
+  "automaticNotices": [
+    {
+      "id": "test-notice-f56db385b11e1c-0",
+      "title": "STAR Test",
+      "periods": [
+        5
+      ],
+      "date": "2026-12-11",
+      "label": "Planned test",
+      "startsOn": "2026-11-27",
+      "endsOn": "2026-12-11"
+    },
+    {
+      "id": "test-notice-99374314f8f1e7-0",
+      "title": "STAR Test",
+      "periods": [
+        7
+      ],
+      "date": "2026-12-11",
+      "label": "Planned test",
+      "startsOn": "2026-11-27",
+      "endsOn": "2026-12-11"
+    },
+    {
+      "id": "test-notice-9ac38dc204b7b0-0",
+      "title": "STAR Test",
+      "periods": [
+        2
+      ],
+      "date": "2026-12-16",
+      "label": "Planned test",
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-16"
+    }
+  ]
 }
