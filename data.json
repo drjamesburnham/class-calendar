@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-10",
+  "builtOn": "2026-12-11",
   "releasedThrough": "2026-12-13",
-  "calendarCheckedOn": "2026-12-10",
+  "calendarCheckedOn": "2026-12-11",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2304,14 +2304,14 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-a9d1350f47eedb",
-      "date": "2026-12-08",
+      "id": "ahs-due-48d89ee4d92c7d",
+      "date": "2026-12-10",
       "periods": [
         4
       ],
-      "title": "Interloper Questions",
-      "kind": "daily",
-      "scope": "daily"
+      "title": "Independent Reading Project",
+      "kind": "hard",
+      "scope": "long-term"
     },
     {
       "id": "ahs-due-fe6065e9913214",
@@ -2346,18 +2346,6 @@
       "startsOn": null,
       "endsOn": null,
       "priority": 0,
-      "status": "active"
-    },
-    {
-      "id": "independent-reading-project-firm-period-4",
-      "title": "Independent Reading Project due Thursday, December 10",
-      "body": "You must turn in your project by this date.",
-      "periods": [
-        4
-      ],
-      "startsOn": "2026-11-23",
-      "endsOn": "2026-12-10",
-      "priority": 100,
       "status": "active"
     },
     {
