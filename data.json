@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-11",
+  "builtOn": "2026-12-12",
   "releasedThrough": "2026-12-13",
-  "calendarCheckedOn": "2026-12-11",
+  "calendarCheckedOn": "2026-12-12",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2284,14 +2284,14 @@
   ],
   "lastDue": [
     {
-      "id": "ahs-due-b8321079b8d2dc",
-      "date": "2026-12-09",
+      "id": "ahs-due-85ed5764833a67",
+      "date": "2026-12-11",
       "periods": [
         1
       ],
-      "title": "Vocab Quiz 4",
-      "kind": "daily",
-      "scope": "daily"
+      "title": "Independent Reading Project",
+      "kind": "hard",
+      "scope": "long-term"
     },
     {
       "id": "ahs-due-c6a3ed6a0c32ef",
@@ -2314,24 +2314,24 @@
       "scope": "long-term"
     },
     {
-      "id": "ahs-due-fe6065e9913214",
-      "date": "2026-12-07",
+      "id": "f56db385b11e1c-0",
+      "date": "2026-12-11",
+      "title": "STAR Test",
+      "type": "test",
       "periods": [
         5
       ],
-      "title": "Questions1-8 (Textbook p. 482).",
-      "kind": "daily",
-      "scope": "daily"
+      "kind": "daily"
     },
     {
-      "id": "ahs-due-a039ecb4c79c32",
-      "date": "2026-12-07",
+      "id": "99374314f8f1e7-0",
+      "date": "2026-12-11",
+      "title": "STAR Test",
+      "type": "test",
       "periods": [
         7
       ],
-      "title": "Questions1-8 (Textbook p. 482).",
-      "kind": "daily",
-      "scope": "daily"
+      "kind": "daily"
     }
   ],
   "announcements": [
@@ -2347,43 +2347,9 @@
       "endsOn": null,
       "priority": 0,
       "status": "active"
-    },
-    {
-      "id": "independent-reading-project-firm-period-1",
-      "title": "Independent Reading Project due Friday, December 11",
-      "body": "You must turn in your project by this date.",
-      "periods": [
-        1
-      ],
-      "startsOn": "2026-11-23",
-      "endsOn": "2026-12-11",
-      "priority": 100,
-      "status": "active"
     }
   ],
   "automaticNotices": [
-    {
-      "id": "test-notice-f56db385b11e1c-0",
-      "title": "STAR Test",
-      "periods": [
-        5
-      ],
-      "date": "2026-12-11",
-      "label": "Planned test",
-      "startsOn": "2026-11-27",
-      "endsOn": "2026-12-11"
-    },
-    {
-      "id": "test-notice-99374314f8f1e7-0",
-      "title": "STAR Test",
-      "periods": [
-        7
-      ],
-      "date": "2026-12-11",
-      "label": "Planned test",
-      "startsOn": "2026-11-27",
-      "endsOn": "2026-12-11"
-    },
     {
       "id": "test-notice-9ac38dc204b7b0-0",
       "title": "STAR Test",
