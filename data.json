@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-13",
-  "releasedThrough": "2026-12-13",
-  "calendarCheckedOn": "2026-12-13",
+  "builtOn": "2026-12-14",
+  "releasedThrough": "2026-12-18",
+  "calendarCheckedOn": "2026-12-14",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -895,6 +895,90 @@
       "period": 7,
       "title": "Presentations / STAR Test",
       "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "839d9d3caeb284",
+      "date": "2026-12-14",
+      "period": 2,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "b95d2413aa01b9",
+      "date": "2026-12-14",
+      "period": 4,
+      "title": "The Cask of Amontillado",
+      "description": ""
+    },
+    {
+      "id": "e45dfe7166ea97",
+      "date": "2026-12-15",
+      "period": 1,
+      "title": "The Cask of Amontillado",
+      "description": ""
+    },
+    {
+      "id": "2f1041efd32064",
+      "date": "2026-12-15",
+      "period": 5,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "25838bff5e5ffc",
+      "date": "2026-12-15",
+      "period": 7,
+      "title": "Genius Project Exhibitions",
+      "description": "Eight students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "9ac38dc204b7b0",
+      "date": "2026-12-16",
+      "period": 2,
+      "title": "Presentations / STAR Test",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "46807f50fb8a09",
+      "date": "2026-12-16",
+      "period": 4,
+      "title": "Vocabulary 4",
+      "description": ""
+    },
+    {
+      "id": "8ab9f21b2e5d6c",
+      "date": "2026-12-17",
+      "period": 1,
+      "title": "Short Story Test",
+      "description": ""
+    },
+    {
+      "id": "6c8950c7787e87",
+      "date": "2026-12-17",
+      "period": 5,
+      "title": "Genius Project Exhibitions",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "68ae63392f5402",
+      "date": "2026-12-17",
+      "period": 7,
+      "title": "Genius Project Exhibitions",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "9deddd650fbe82",
+      "date": "2026-12-18",
+      "period": 2,
+      "title": "Genius Project Exhibitions",
+      "description": "Six students will set up their Genius Projects in the classroom and present them at the same time, like at a science fair. Their projects will stay set up for the whole class period."
+    },
+    {
+      "id": "87ef543ae480e0",
+      "date": "2026-12-18",
+      "period": 4,
+      "title": "Short Story Test",
+      "description": ""
     }
   ],
   "classDays": [
@@ -1689,6 +1773,54 @@
     {
       "period": 7,
       "date": "2026-12-11"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-14"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-14"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-15"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-15"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-16"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-16"
+    },
+    {
+      "period": 1,
+      "date": "2026-12-17"
+    },
+    {
+      "period": 5,
+      "date": "2026-12-17"
+    },
+    {
+      "period": 7,
+      "date": "2026-12-17"
+    },
+    {
+      "period": 2,
+      "date": "2026-12-18"
+    },
+    {
+      "period": 4,
+      "date": "2026-12-18"
     }
   ],
   "deadlines": [
@@ -2129,80 +2261,7 @@
       "calendarDue": true
     }
   ],
-  "plans": [
-    {
-      "id": "839d9d3caeb284",
-      "date": "2026-12-14",
-      "period": 2,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "b95d2413aa01b9",
-      "date": "2026-12-14",
-      "period": 4,
-      "title": "The Cask of Amontillado"
-    },
-    {
-      "id": "e45dfe7166ea97",
-      "date": "2026-12-15",
-      "period": 1,
-      "title": "The Cask of Amontillado"
-    },
-    {
-      "id": "2f1041efd32064",
-      "date": "2026-12-15",
-      "period": 5,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "25838bff5e5ffc",
-      "date": "2026-12-15",
-      "period": 7,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "9ac38dc204b7b0",
-      "date": "2026-12-16",
-      "period": 2,
-      "title": "Presentations / STAR Test"
-    },
-    {
-      "id": "46807f50fb8a09",
-      "date": "2026-12-16",
-      "period": 4,
-      "title": "Vocabulary 4"
-    },
-    {
-      "id": "8ab9f21b2e5d6c",
-      "date": "2026-12-17",
-      "period": 1,
-      "title": "Short Story Test"
-    },
-    {
-      "id": "6c8950c7787e87",
-      "date": "2026-12-17",
-      "period": 5,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "68ae63392f5402",
-      "date": "2026-12-17",
-      "period": 7,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "9deddd650fbe82",
-      "date": "2026-12-18",
-      "period": 2,
-      "title": "Genius Project Exhibitions"
-    },
-    {
-      "id": "87ef543ae480e0",
-      "date": "2026-12-18",
-      "period": 4,
-      "title": "Short Story Test"
-    }
-  ],
+  "plans": [],
   "assessments": [
     {
       "id": "36e0bbfbda9879-0",
@@ -2279,6 +2338,27 @@
       "period": 7,
       "date": "2026-12-11",
       "title": "STAR Test",
+      "type": "test"
+    },
+    {
+      "id": "9ac38dc204b7b0-0",
+      "period": 2,
+      "date": "2026-12-16",
+      "title": "STAR Test",
+      "type": "test"
+    },
+    {
+      "id": "8ab9f21b2e5d6c-0",
+      "period": 1,
+      "date": "2026-12-17",
+      "title": "Short Story Test",
+      "type": "test"
+    },
+    {
+      "id": "87ef543ae480e0-0",
+      "period": 4,
+      "date": "2026-12-18",
+      "title": "Short Story Test",
       "type": "test"
     }
   ],
