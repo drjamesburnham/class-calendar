@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-14",
+  "builtOn": "2026-12-15",
   "releasedThrough": "2026-12-18",
-  "calendarCheckedOn": "2026-12-14",
+  "calendarCheckedOn": "2026-12-15",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2384,14 +2384,14 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-48d89ee4d92c7d",
-      "date": "2026-12-10",
+      "id": "ahs-due-002a5b08cd8e27",
+      "date": "2026-12-14",
       "periods": [
         4
       ],
-      "title": "Independent Reading Project",
-      "kind": "hard",
-      "scope": "long-term"
+      "title": "The Necklace Questions",
+      "kind": "daily",
+      "scope": "daily"
     },
     {
       "id": "f56db385b11e1c-0",
