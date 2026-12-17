@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-16",
+  "builtOn": "2026-12-17",
   "releasedThrough": "2026-12-18",
-  "calendarCheckedOn": "2026-12-16",
+  "calendarCheckedOn": "2026-12-17",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2374,22 +2374,22 @@
       "scope": "daily"
     },
     {
-      "id": "ahs-due-c6a3ed6a0c32ef",
-      "date": "2026-12-08",
+      "id": "9ac38dc204b7b0-0",
+      "date": "2026-12-16",
+      "title": "STAR Test",
+      "type": "test",
       "periods": [
         2
       ],
-      "title": "Questions1-8 (Textbook p. 482).",
-      "kind": "daily",
-      "scope": "daily"
+      "kind": "daily"
     },
     {
-      "id": "ahs-due-002a5b08cd8e27",
-      "date": "2026-12-14",
+      "id": "ahs-due-d89291de7ce43d",
+      "date": "2026-12-16",
       "periods": [
         4
       ],
-      "title": "The Necklace Questions",
+      "title": "Vocab Quiz 4",
       "kind": "daily",
       "scope": "daily"
     },
@@ -2430,17 +2430,6 @@
     }
   ],
   "automaticNotices": [
-    {
-      "id": "test-notice-9ac38dc204b7b0-0",
-      "title": "STAR Test",
-      "periods": [
-        2
-      ],
-      "date": "2026-12-16",
-      "label": "Planned test",
-      "startsOn": "2026-12-02",
-      "endsOn": "2026-12-16"
-    },
     {
       "id": "test-notice-8ab9f21b2e5d6c-0",
       "title": "Short Story Test",
