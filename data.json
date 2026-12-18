@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "builtOn": "2026-12-17",
+  "builtOn": "2026-12-18",
   "releasedThrough": "2026-12-18",
-  "calendarCheckedOn": "2026-12-17",
+  "calendarCheckedOn": "2026-12-18",
   "termEnd": "2026-12-18",
   "windowStart": "2026-08-12",
   "planningThrough": "2026-12-18",
@@ -2364,14 +2364,14 @@
   ],
   "lastDue": [
     {
-      "id": "ahs-due-af1b7e6bdc0ea0",
-      "date": "2026-12-15",
+      "id": "8ab9f21b2e5d6c-0",
+      "date": "2026-12-17",
+      "title": "Short Story Test",
+      "type": "test",
       "periods": [
         1
       ],
-      "title": "The Necklace Questions",
-      "kind": "daily",
-      "scope": "daily"
+      "kind": "daily"
     },
     {
       "id": "9ac38dc204b7b0-0",
@@ -2430,17 +2430,6 @@
     }
   ],
   "automaticNotices": [
-    {
-      "id": "test-notice-8ab9f21b2e5d6c-0",
-      "title": "Short Story Test",
-      "periods": [
-        1
-      ],
-      "date": "2026-12-17",
-      "label": "Planned test",
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-17"
-    },
     {
       "id": "test-notice-87ef543ae480e0-0",
       "title": "Short Story Test",
